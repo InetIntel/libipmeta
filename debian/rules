@@ -44,7 +44,7 @@ build-stamp: configure-stamp
 	dh_testdir
 
 	# Add here commands to compile the package.
-	$(MAKE)
+	$(MAKE) CPPFLAGS+=-std=gnu17
 
 	touch build-stamp
 
